@@ -6,7 +6,13 @@ An agent skill: a security rule book and an audit method for AI coding agents. T
 
 ## Install
 
-Put this folder, under the name `deep-security-audit-and-rules`, in the skills folder of your agent. For many agents that is `~/.agents/skills/`; Claude Code uses `~/.claude/skills/`. Then ask the agent, inside your project, to audit it.
+Put this folder, under the name `deep-security-audit-and-rules`, in the skills folder of your agent. For many agents that is `~/.agents/skills/`; Claude Code uses `~/.claude/skills/`. For example:
+
+```
+git clone https://github.com/kepleridigital/deep-security-audit-and-rules ~/.agents/skills/deep-security-audit-and-rules
+```
+
+Then ask the agent, inside your project, to audit it.
 
 It needs nothing else. The scripts in `tools/` are only for maintenance and need Python 3.
 
